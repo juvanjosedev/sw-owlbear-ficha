@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "author": "Mesa Viva",
-  "description": "Ficha completa de Sword World 2.5 guardada no token, com foto, classes, golpes, magias, itens e rolagens. Conecta com a batalha do Encontro.",
+  "description": "Ficha completa de Sword World 2.5 no token: classes, golpes, magias, itens e rolagens. Conecta com a batalha do Encontro.",
   "icon": "/sw-owlbear-ficha/logo.png",
   "action": {
     "title": "Ficha",
